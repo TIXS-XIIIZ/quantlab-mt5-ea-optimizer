@@ -1,0 +1,6 @@
+{
+  "name": "QuantLab: MT5 EA Optimizer",
+  "description": "MetaTrader 5 Expert Advisor backtesting and optimization workflow manager.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
